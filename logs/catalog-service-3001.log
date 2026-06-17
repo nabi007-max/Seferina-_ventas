@@ -1,0 +1,20 @@
+
+> catalog-service@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+Catalog Service ejecutándose en http://localhost:3001
+[0mGET /api/catalog/productos [36m304[0m 69.565 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 3.224 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 20.465 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 5.787 ms - -[0m
+[0mGET /api/catalog/categorias [36m304[0m 8.793 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 8.729 ms - -[0m
+[0mGET /api/catalog/categorias [36m304[0m 11.671 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 19.398 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 42.097 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 2.739 ms - -[0m

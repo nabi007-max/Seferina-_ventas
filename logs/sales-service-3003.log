@@ -1,0 +1,27 @@
+
+> sales-service@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+Sales Service ejecutándose en http://localhost:3003
+[0mGET /api/sales/ventas [36m304[0m 44.715 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 8.417 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 5.329 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 12.844 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 9.944 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 31.461 ms - -[0m
+[0mPOST /api/sales/ventas [32m201[0m 37.175 ms - 334[0m
+[0mGET /api/sales/clientes [32m200[0m 6.057 ms - 1259[0m
+[0mGET /api/sales/ventas [32m200[0m 17.796 ms - 9442[0m
+[0mGET /api/sales/clientes [36m304[0m 10.728 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 7.548 ms - -[0m
+[0mPOST /api/sales/ventas [32m201[0m 45.909 ms - 325[0m
+[0mGET /api/sales/clientes [32m200[0m 2.818 ms - 1259[0m
+[0mGET /api/sales/ventas [32m200[0m 13.733 ms - 9894[0m
+[0mGET /api/sales/clientes [36m304[0m 5.097 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 10.870 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 11.950 ms - -[0m

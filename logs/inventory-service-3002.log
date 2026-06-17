@@ -1,0 +1,35 @@
+
+> inventory-service@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+Inventory Service ejecutándose en http://localhost:3002
+[0mGET /api/inventory/stock [36m304[0m 82.811 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 2.479 ms - -[0m
+[0mGET /api/inventory/stock/movimientos [32m200[0m 6.961 ms - 12237[0m
+[0mGET /api/inventory/sucursales [36m304[0m 12.227 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 3.593 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 1.695 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 13.201 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 11.695 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 18.923 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 25.121 ms - -[0m
+[0mGET /api/inventory/stock [32m200[0m 11.641 ms - 3925[0m
+[0mGET /api/inventory/sucursales [36m304[0m 17.431 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 18.061 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 3.046 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 5.441 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 8.210 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 12.158 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 6.224 ms - -[0m
+[0mGET /api/inventory/stock [32m200[0m 1.771 ms - 3925[0m
+[0mGET /api/inventory/stock [36m304[0m 41.665 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 6.345 ms - -[0m
+[0mGET /api/inventory/stock/movimientos [32m200[0m 7.091 ms - 12952[0m
+[0mGET /api/inventory/stock [36m304[0m 9.310 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 0.968 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 1.106 ms - -[0m

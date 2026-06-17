@@ -1,0 +1,94 @@
+
+> api-gateway@1.2.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+API Gateway ejecutándose en http://localhost:3000
+Versión corregida: 1.2.0
+Servicios conectados:
+Catalog Service: http://localhost:3001
+Inventory Service: http://localhost:3002
+Sales Service: http://localhost:3003
+Purchases Service: http://localhost:3004
+Payments Service: http://localhost:3005
+Billing Service: http://localhost:3006
+Operations Service: http://localhost:3007
+Users Service: http://localhost:3008
+[0mGET /api/payments/cuentas-pagar [36m304[0m 89.553 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 106.495 ms - -[0m
+[0mGET /api/billing/facturas [32m200[0m 85.413 ms - 4175[0m
+[0mGET /api/payments/cuentas-cobrar [36m304[0m 93.873 ms - -[0m
+[0mGET /api/payments/pagos [32m200[0m 99.294 ms - 8117[0m
+[0mGET /api/inventory/stock [36m304[0m 99.091 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 3.266 ms - -[0m
+[0mGET /api/inventory/stock/movimientos [32m200[0m 14.648 ms - 12237[0m
+[0mGET /api/inventory/sucursales [36m304[0m 16.847 ms - -[0m
+[0mGET /api/purchases/compras [36m304[0m 37.050 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 46.134 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 52.746 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 5.725 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 7.228 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 12.246 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 16.379 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 10.265 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 16.027 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 19.797 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 18.240 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 14.734 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 16.296 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 26.287 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 24.923 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 28.710 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 40.721 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 28.362 ms - -[0m
+[0mPOST /api/sales/ventas [32m201[0m 49.029 ms - 334[0m
+[0mPOST /api/billing/facturas [32m201[0m 15.711 ms - 115[0m
+[0mPOST /api/billing/facturas/16/enviar-correo [32m200[0m 4267.297 ms - 177[0m
+[0mGET /api/catalog/productos [36m304[0m 10.161 ms - -[0m
+[0mGET /api/sales/clientes [32m200[0m 12.036 ms - 1259[0m
+[0mGET /api/inventory/stock [32m200[0m 18.221 ms - 3925[0m
+[0mGET /api/sales/ventas [32m200[0m 27.586 ms - 9442[0m
+[0mGET /api/users/usuarios [36m304[0m 14.429 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 25.330 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 25.500 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 15.923 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 9.730 ms - -[0m
+[0mGET /api/catalog/categorias [36m304[0m 14.289 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 7.515 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 13.755 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 16.692 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 20.688 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 11.788 ms - -[0m
+[0mPOST /api/sales/ventas [32m201[0m 54.958 ms - 325[0m
+[0mPOST /api/billing/facturas [32m201[0m 16.175 ms - 115[0m
+[0mPOST /api/billing/facturas/17/enviar-correo [32m200[0m 4027.162 ms - 177[0m
+[0mGET /api/catalog/categorias [36m304[0m 16.980 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 18.021 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 19.646 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 19.459 ms - -[0m
+[0mGET /api/inventory/stock [32m200[0m 21.792 ms - 3925[0m
+[0mGET /api/catalog/productos [36m304[0m 23.797 ms - -[0m
+[0mGET /api/sales/clientes [32m200[0m 6.066 ms - 1259[0m
+[0mGET /api/payments/pagos [32m200[0m 66.885 ms - 8847[0m
+[0mGET /api/users/usuarios [36m304[0m 59.378 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 75.855 ms - -[0m
+[0mGET /api/billing/facturas [32m200[0m 75.874 ms - 4789[0m
+[0mGET /api/catalog/productos [36m304[0m 83.564 ms - -[0m
+[0mGET /api/payments/cuentas-cobrar [36m304[0m 70.745 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 7.765 ms - -[0m
+[0mGET /api/payments/cuentas-pagar [36m304[0m 9.609 ms - -[0m
+[0mGET /api/inventory/stock/movimientos [32m200[0m 10.037 ms - 12952[0m
+[0mGET /api/purchases/compras [36m304[0m 20.753 ms - -[0m
+[0mGET /api/sales/ventas [32m200[0m 31.655 ms - 9894[0m
+[0mGET /api/sales/clientes [36m304[0m 7.386 ms - -[0m
+[0mGET /api/catalog/productos [36m304[0m 7.546 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 11.905 ms - -[0m
+[0mGET /api/sales/clientes [36m304[0m 15.943 ms - -[0m
+[0mGET /api/inventory/stock [36m304[0m 14.025 ms - -[0m
+[0mGET /api/inventory/sucursales [36m304[0m 13.878 ms - -[0m
+[0mGET /api/sales/ventas [36m304[0m 17.357 ms - -[0m
+[0mGET /api/inventory/almacenes [36m304[0m 4.938 ms - -[0m

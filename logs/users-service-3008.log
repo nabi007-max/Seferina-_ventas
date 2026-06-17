@@ -1,0 +1,18 @@
+
+> users-service@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+Users Service ejecutándose en http://localhost:3008
+[0mGET /api/users/usuarios [36m304[0m 35.374 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 4.333 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 9.541 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 2.899 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 5.621 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 11.278 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 40.722 ms - -[0m
+[0mGET /api/users/usuarios [36m304[0m 3.340 ms - -[0m
